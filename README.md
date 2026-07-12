@@ -27,17 +27,18 @@ The automated test performs the following steps:
 ```
 src
 ├── main
-│   ├── java
-│   │   ├── pages
-│   │   ├── objects
-│   │   ├── utils
-│   │   └── factory
-		└── Base
-		└── config
-		└── testcases
+│   ├── java   
 │   └── resources
 └── test
     └── java
+		├── pages
+		├── objects
+		├── utils
+		├── factory
+		├── base
+		├── config
+		├── testcases
+		
 ```
 
 ## How to Run
